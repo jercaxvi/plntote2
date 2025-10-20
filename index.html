@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PLNTOTE Eco Tote Bags</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background-color: #f5f5f5;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      color: #333;
+      padding: 20px;
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    header h1 {
+      font-size: 26px;
+      color: #333;
+    }
+
+    header p {
+      color: #666;
+      font-size: 14px;
+    }
+
+    .container {
+      background-color: #ffffff;
+      border-radius: 16px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      width: 90%;
+      max-width: 900px;
+      display: flex;
+      flex-direction: row;
+      padding: 20px;
+    }
+
+    .sidebar {
+      width: 40%;
+      padding-right: 20px;
+      border-right: 1px solid #ddd;
+    }
+
+    .sidebar h3 {
+      font-weight: 600;
+      color: #555;
+      margin-bottom: 15px;
+    }
+
+    .sidebar button {
+      display: block;
+      width: 100%;
+      padding: 10px 12px;
+      margin: 6px 0;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      background-color: #f0f0f0;
+      color: #333;
+      font-weight: 500;
+      cursor: pointer;
+      transition: all 0.3s;
+      text-align: left;
+    }
+
+    .sidebar button:hover,
+    .sidebar button.active {
+      background-color: #d9d9d9;
+    }
+
+    .content {
+      width: 60%;
+      padding-left: 20px;
+    }
+
+    .content h2 {
+      margin-bottom: 10px;
+      color: #333;
+    }
+
+    .content p {
+      color: #555;
+      line-height: 1.6;
+    }
+
+    .price {
+      font-size: 22px;
+      font-weight: 600;
+      color: #444;
+      margin: 10px 0;
+    }
+
+    .quote {
+      font-style: italic;
+      color: #777;
+      border-left: 3px solid #ccc;
+      padding-left: 10px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>PLNTOTE Eco Tote Bag</h1>
+    <p>Stylish • Sustainable • Smart Choice</p>
+  </header>
+
+  <div class="container">
+    <div class="sidebar">
+      <h3>PRICING TECHNIQUES</h3>
+      <button class="active" onclick="showContent('intro')">Introduction to Pricing</button>
+      <button onclick="showContent('cost')">Cost-Based Pricing</button>
+      <button onclick="showContent('value')">Value-Based Pricing</button>
+      <button onclick="showContent('competition')">Competition-Based Pricing</button>
+      <button onclick="showContent('psychological')">Psychological Pricing</button>
+      <button onclick="showContent('penetration')">Penetration Pricing</button>
+      <button onclick="showContent('skimming')">Skimming Pricing</button>
+      <button onclick="showContent('bundle')">Bundle Pricing</button>
+      <button onclick="showContent('dynamic')">Dynamic Pricing</button>
+      <button onclick="showContent('geographic')">Geographic Pricing</button>
+    </div>
+
+    <div class="content" id="content-area">
+      <h2>Introduction to Pricing</h2>
+      <p>Pricing is how PLNTOTE determines the worth of every eco-friendly tote bag —
+        balancing sustainability, craftsmanship, customer satisfaction, and brand values.</p>
+      <p class="price">₱349.00</p>
+      <p class="quote">“Carry the world, care for the planet.”</p>
+    </div>
+  </div>
+
+  <script>
+    const contents = {
+      intro: {
+        title: "Introduction to Pricing",
+        text: "Pricing helps PLNTOTE determine how to offer premium-quality tote bags at fair and eco-conscious prices, aligning sustainability with affordability.",
+        price: "₱349.00",
+        quote: "“Carry the world, care for the planet.”"
+      },
+      cost: {
+        title: "Cost-Based Pricing",
+        text: "PLNTOTE calculates the total production cost — fabric, printing, stitching, and packaging — and adds a fair profit margin to ensure sustainable operations.",
+        price: "₱320.00",
+        quote: "“Fair price, fair planet.”"
+      },
+      value: {
+        title: "Value-Based Pricing",
+        text: "Pricing reflects the perceived value customers find in eco-friendly materials, reusability, and minimalist design — not just the cost of production.",
+        price: "₱400.00",
+        quote: "“Priced by worth, not by weight.”"
+      },
+      competition: {
+        title: "Competition-Based Pricing",
+        text: "PLNTOTE considers competitor tote prices and positions its product slightly above average to reflect its premium sustainable quality.",
+        price: "₱370.00",
+        quote: "“Standing out by quality, not just cost.”"
+      },
+      psychological: {
+        title: "Psychological Pricing",
+        text: "By setting prices like ₱349 instead of ₱350, PLNTOTE subtly influences customer perception, making the product appear more affordable.",
+        price: "₱349.00",
+        quote: "“A small number makes a big difference.”"
+      },
+      penetration: {
+        title: "Penetration Pricing",
+        text: "For new markets, PLNTOTE offers lower introductory prices to attract eco-conscious customers and build loyalty before adjusting to regular prices.",
+        price: "₱299.00",
+        quote: "“Starting small, growing green.”"
+      },
+      skimming: {
+        title: "Skimming Pricing",
+        text: "When launching a limited-edition tote, PLNTOTE prices it higher to target trendsetters and early adopters before gradually reducing the price.",
+        price: "₱499.00",
+        quote: "“Premium today, popular tomorrow.”"
+      },
+      bundle: {
+        title: "Bundle Pricing",
+        text: "PLNTOTE offers bundles — like 3 eco totes for ₱899 — giving customers more value while increasing total sales.",
+        price: "₱899.00 (Set of 3)",
+        quote: "“More bags, less waste.”"
+      },
+      dynamic: {
+        title: "Dynamic Pricing",
+        text: "Prices adjust during sales seasons or online campaigns depending on demand, stock, and market conditions.",
+        price: "₱329.00 (Sale Price)",
+        quote: "“Flexible pricing, steady purpose.”"
+      },
+      geographic: {
+        title: "Geographic Pricing",
+        text: "PLNTOTE adjusts prices based on shipping locations and logistics costs — keeping it fair for both local and distant customers.",
+        price: "₱359.00 (Metro) / ₱379.00 (Provincial)",
+        quote: "“Different places, same eco passion.”"
+      }
+    };
+
+    function showContent(type) {
+      const content = contents[type];
+      document.querySelectorAll('.sidebar button').forEach(btn => btn.classList.remove('active'));
+      event.target.classList.add('active');
+
+      document.getElementById('content-area').innerHTML = `
+        <h2>${content.title}</h2>
+        <p>${content.text}</p>
+        <p class="price">${content.price}</p>
+        <p class="quote">${content.quote}</p>
+      `;
+    }
+  </script>
+
+</body>
+</html>
